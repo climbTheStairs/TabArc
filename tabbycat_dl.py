@@ -32,7 +32,7 @@ ENDPOINTS = [
 def eprint(*args):
     print(*args, file=sys.stderr)
 
-PAT_TOURN = re.compile(r"^https://([0-9a-z.-]+)/([0-9A-Za-z_]+)/$")
+PAT_TOURN = re.compile(r"^https://([0-9a-z.-]+)/([0-9A-Za-z_-]+)/$")
 def main():
     assert len(sys.argv) == 2, "usage: {sys.argv[0]} tab_url"
     domain, tourn = PAT_TOURN.search(sys.argv[1]).groups()
